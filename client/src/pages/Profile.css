@@ -1,0 +1,231 @@
+.profile-container {
+  display: grid;
+  gap: 1.5rem;
+  padding: 2rem;
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+.profile-header-card,
+.profile-edit-card,
+.profile-properties-card {
+  border-radius: 1rem;
+  background: #121212;
+  color: #f8f8f8;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  overflow: hidden;
+}
+
+.profile-header-card {
+  display: grid;
+  grid-template-columns: minmax(180px, 280px) minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+  padding: 1.5rem;
+}
+
+.profile-avatar {
+  min-width: 0;
+}
+
+.profile-avatar img {
+  width: 100%;
+  height: 100%;
+  min-height: 220px;
+  max-height: 280px;
+  object-fit: cover;
+  border-radius: 1rem;
+}
+
+.profile-header-details {
+  min-width: 0;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.profile-header-details h1 {
+  font-size: clamp(2rem, 4vw, 3.6rem);
+  line-height: 1.05;
+  overflow-wrap: anywhere;
+}
+
+.profile-role {
+  color: #cbd5e1;
+}
+
+.profile-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.profile-stats-grid > div {
+  background: rgba(15, 23, 42, 0.55);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 0.75rem;
+  padding: 0.75rem;
+}
+
+.profile-stats-grid span {
+  display: block;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #f8fafc;
+}
+
+.profile-stats-grid p {
+  margin-top: 0.2rem;
+  color: #cbd5e1;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 1.5rem;
+}
+
+.profile-edit-card,
+.profile-properties-card {
+  padding: 1.5rem;
+  min-width: 0;
+}
+
+.profile-edit-card .section-heading h2,
+.profile-properties-card .section-heading h2 {
+  margin-top: 0.4rem;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.profile-form .form-row {
+  display: grid;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.profile-form label {
+  color: #e2e8f0;
+  font-weight: 600;
+}
+
+.profile-form input {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 0.75rem;
+  background: #181818;
+  color: #f8f8f8;
+}
+
+.profile-cta-row {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.profile-property-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+
+.profile-property-summary > div {
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  background: rgba(15, 23, 42, 0.5);
+  border-radius: 0.75rem;
+  padding: 0.75rem;
+}
+
+.profile-summary-label {
+  display: block;
+  color: #94a3b8;
+  font-size: 0.82rem;
+  margin-bottom: 0.25rem;
+}
+
+.profile-property-summary strong {
+  font-size: 1.4rem;
+}
+
+.profile-property-list {
+  min-width: 0;
+}
+
+.profile-empty-state {
+  display: grid;
+  gap: 0.8rem;
+  padding: 1rem;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 0.75rem;
+  background: rgba(15, 23, 42, 0.35);
+}
+
+@media (max-width: 1080px) {
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .profile-header-card {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-avatar img {
+    max-height: 260px;
+  }
+
+  .profile-stats-grid,
+  .profile-property-summary {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .profile-container {
+    padding: 1rem;
+    gap: 1rem;
+  }
+
+  .profile-header-card,
+  .profile-edit-card,
+  .profile-properties-card {
+    padding: 1rem;
+  }
+
+  .profile-header-details h1 {
+    font-size: clamp(1.75rem, 8vw, 2.5rem);
+  }
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.85rem 1.3rem;
+  border-radius: 999px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: #4f46e5;
+  color: white;
+}
+
+.btn-secondary {
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+}
+
+.btn-outline {
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: transparent;
+  color: white;
+}

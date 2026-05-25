@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" role="img" aria-labelledby="buyMyPlotLogoTitle" preserveAspectRatio="xMidYMid meet">
+  <title id="buyMyPlotLogoTitle">BuyMyPlot emblem</title>
+  <defs>
+    <linearGradient id="goldOuter" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#f5dd8a"/>
+      <stop offset="45%" stop-color="#d8b35a"/>
+      <stop offset="100%" stop-color="#97702d"/>
+    </linearGradient>
+    <linearGradient id="goldInner" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7e6a7"/>
+      <stop offset="100%" stop-color="#c39638"/>
+    </linearGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <rect width="260" height="260" rx="36" fill="#1f2430"/>
+  <path d="M130 28 L212 111 L212 160 C212 182 194 200 172 200 L88 200 C66 200 48 182 48 160 L48 111 Z" fill="#13233c" opacity="0.92"/>
+
+  <g filter="url(#softGlow)" fill="none" stroke="url(#goldOuter)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M60 109 L130 49 L183 94"/>
+    <path d="M171 81 L171 108"/>
+    <path d="M80 111 V170 H180"/>
+    <path d="M60 109 V95 C60 61 87 34 121 34 H145 C179 34 206 61 206 95 V109"/>
+    <path d="M128 126 L128 210"/>
+    <path d="M128 210 L92 174"/>
+    <path d="M128 210 L164 174"/>
+    <path d="M128 178 C110 178 96 165 96 148 V139"/>
+    <path d="M160 139 V148 C160 165 146 178 128 178"/>
+  </g>
+
+  <g fill="url(#goldInner)">
+    <rect x="118" y="122" width="22" height="44" rx="6"/>
+    <rect x="106" y="164" width="46" height="10" rx="5"/>
+    <circle cx="145" cy="124" r="3.5"/>
+  </g>
+</svg>

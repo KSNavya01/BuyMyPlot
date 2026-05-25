@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" preserveAspectRatio="xMidYMid slice" role="img" aria-labelledby="eliteNestHeroTitle">
+  <title id="eliteNestHeroTitle">EliteNest hero background</title>
+  <defs>
+    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#101826"/>
+      <stop offset="100%" stop-color="#141b30"/>
+    </linearGradient>
+    <radialGradient id="heroLight" cx="50%" cy="38%" r="40%">
+      <stop offset="0%" stop-color="rgba(233, 187, 82, 0.35)"/>
+      <stop offset="100%" stop-color="rgba(233, 187, 82, 0)"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#heroBg)"/>
+  <circle cx="660" cy="170" r="220" fill="url(#heroLight)"/>
+  <g fill="none" stroke="#d4af37" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M230 380 C280 340 340 315 410 320 C475 325 530 350 590 375 C645 398 690 410 730 410" opacity="0.3"/>
+    <path d="M280 420 C330 390 390 375 450 380 C520 385 580 410 640 430 C690 446 730 456 760 460" opacity="0.18"/>
+  </g>
+  <g transform="translate(140, 100)">
+    <path d="M208 237 L320 124 L440 237" fill="none" stroke="url(#heroBg)" stroke-width="24"/>
+    <path d="M205 240 L205 310 H455 V210" fill="none" stroke="url(#heroBg)" stroke-width="26"/>
+    <path d="M230 310 C280 265 330 250 370 250 C410 250 460 265 510 310" fill="none" stroke="#d4af37" stroke-width="24" stroke-linecap="round"/>
+    <path d="M205 327 C250 280 305 260 360 260 C415 260 470 280 515 327" fill="none" stroke="#d4af37" stroke-width="20" opacity="0.6"/>
+    <path d="M246 153 L320 90 L410 152" fill="none" stroke="#f7e3a2" stroke-width="18" opacity="0.95"/>
+    <path d="M320 90 L500 132 L498 154" fill="none" stroke="#f7e3a2" stroke-width="18" opacity="0.85"/>
+  </g>
+  <text x="60" y="390" font-family="Inter, sans-serif" font-size="58" font-weight="800" fill="#f8e28c">EliteNest</text>
+  <text x="60" y="460" font-family="Inter, sans-serif" font-size="30" fill="#d1d5db">DreamHomeBuilders</text>
+</svg>

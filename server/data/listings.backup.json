@@ -1,0 +1,151 @@
+[
+  {
+    "id": "1",
+    "title": "Bangalore Smart Plot",
+    "description": "A spacious Bangalore plot with strong access to schools, transit, and growth corridors.",
+    "price": 6500000,
+    "location": "Electronic City, Bangalore",
+    "address": "Electronic City, Bangalore, Karnataka",
+    "images": [
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "createdAt": "2026-05-23T02:06:05.255Z",
+    "updatedAt": "2026-05-25T09:38:21.623Z",
+    "trustScore": 97,
+    "area": "2400 sq ft",
+    "plotSize": "30x40 ft",
+    "verified": true,
+    "nearby": [
+      "Schools",
+      "Metro",
+      "Shopping"
+    ],
+    "aiValuation": 6825000,
+    "reviews": [
+      {
+        "id": "review-1779701901622-3163",
+        "reviewerName": "navya",
+        "rating": 5,
+        "comment": "good ventilation i had intrest to but due to money shortage",
+        "createdAt": "2026-05-25T09:38:21.622Z",
+        "verifiedVisit": true
+      },
+      {
+        "id": "review-seed-1-1",
+        "reviewerName": "Neha R.",
+        "rating": 4,
+        "comment": "Good road access and daily convenience stores nearby. Suitable for family investment.",
+        "createdAt": "2026-05-20T09:26:36.676Z",
+        "verifiedVisit": true
+      },
+      {
+        "id": "review-seed-1-2",
+        "reviewerName": "Vikram P.",
+        "rating": 5,
+        "comment": "Documentation looked transparent and the listing details matched the on-site condition.",
+        "createdAt": "2026-05-17T09:26:36.676Z",
+        "verifiedVisit": false
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 3,
+    "propertyType": "Residential Plot",
+    "possessionStatus": "Ready to Register",
+    "listedBy": "Owner"
+  },
+  {
+    "id": "2",
+    "title": "Whitefield Family House",
+    "description": "A modern Bangalore home with curated amenities and investor-ready access.",
+    "price": 4200000,
+    "location": "Whitefield, Bangalore",
+    "address": "Whitefield, Bangalore, Karnataka",
+    "images": [
+      "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "createdAt": "2026-05-23T02:06:05.257Z",
+    "updatedAt": "2026-05-23T02:06:05.257Z",
+    "trustScore": 92,
+    "area": "1200 sq ft",
+    "plotSize": "1200 sq ft",
+    "verified": true,
+    "nearby": [
+      "Metro Station",
+      "Schools",
+      "Shopping"
+    ],
+    "aiValuation": 4410000,
+    "reviews": [
+      {
+        "id": "review-seed-2-1",
+        "reviewerName": "Rohit D.",
+        "rating": 5,
+        "comment": "Public transport and school access are practical. Seller response was quick and helpful.",
+        "createdAt": "2026-05-05T09:26:36.677Z",
+        "verifiedVisit": true
+      },
+      {
+        "id": "review-seed-2-2",
+        "reviewerName": "Priya S.",
+        "rating": 4,
+        "comment": "Clear legal papers and smooth owner communication. Area feels safe and well connected.",
+        "createdAt": "2026-05-02T09:26:36.677Z",
+        "verifiedVisit": false
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 2,
+    "propertyType": "Residential Plot",
+    "possessionStatus": "Ready to Register",
+    "listedBy": "Owner"
+  },
+  {
+    "id": "3",
+    "title": "JP Nagar Plot",
+    "description": "A quiet Bangalore plot with verified seller details and strong location value.",
+    "price": 3100000,
+    "location": "JP Nagar, Bangalore",
+    "address": "JP Nagar, Bangalore, Karnataka",
+    "images": [
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80"
+    ],
+    "createdAt": "2026-05-23T02:06:05.257Z",
+    "updatedAt": "2026-05-23T02:06:05.257Z",
+    "trustScore": 90,
+    "area": "2000 sq ft",
+    "plotSize": "0.75 acre",
+    "verified": true,
+    "nearby": [
+      "Schools",
+      "Metro",
+      "Shopping"
+    ],
+    "aiValuation": 3255000,
+    "reviews": [
+      {
+        "id": "review-seed-3-1",
+        "reviewerName": "Arjun K.",
+        "rating": 5,
+        "comment": "Visited this plot recently. Pricing is fair for this micro-market and locality demand.",
+        "createdAt": "2026-05-15T09:26:36.677Z",
+        "verifiedVisit": true
+      },
+      {
+        "id": "review-seed-3-2",
+        "reviewerName": "Neha R.",
+        "rating": 4,
+        "comment": "Good road access and daily convenience stores nearby. Suitable for family investment.",
+        "createdAt": "2026-05-12T09:26:36.677Z",
+        "verifiedVisit": false
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 2,
+    "propertyType": "Residential Plot",
+    "possessionStatus": "Ready to Register",
+    "listedBy": "Owner"
+  }
+]
